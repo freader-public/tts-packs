@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "ru-vosk07-hybrid",
+      "file": "ru-vosk07-hybrid.tar.gz",
+      "sizeBytes": 71440232,
+      "sha256": "f524f5e9edf804eb0a6efa270f199516c868adb1390aa4e155a9ac31969403d3",
+      "urls": [
+        "https://github.com/freader-public/tts-packs/releases/download/v1/ru-vosk07-hybrid.tar.gz"
+      ]
+    },
+    {
+      "id": "ru-omographs-turbo31-int8",
+      "file": "ru-omographs-turbo31-int8.tar.gz",
+      "sizeBytes": 57827942,
+      "sha256": "3d28656a1be096e98bde6fce76af4ffdc113573e49a5c7292d0007d1bdfa6339",
+      "urls": [
+        "https://github.com/freader-public/tts-packs/releases/download/v1/ru-omographs-turbo31-int8.tar.gz"
+      ]
+    },
+    {
+      "id": "intl-supertonic3-hybrid",
+      "file": "intl-supertonic3-hybrid.tar.gz",
+      "sizeBytes": 105381185,
+      "sha256": "a806c8ba3857367944d27fa59c061d78dc7f60530e5b4b905d56952c8ba9cc53",
+      "urls": [
+        "https://github.com/freader-public/tts-packs/releases/download/v1/intl-supertonic3-hybrid.tar.gz"
+      ]
+    }
+  ]
+}
