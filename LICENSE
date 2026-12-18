@@ -1,0 +1,23 @@
+FReader TTS Voice Packs — Licensing Overview
+
+Each voice pack in this repository and its releases is distributed under the
+license of its upstream model. Full verbatim license texts are included in the
+`licenses/` directory and in `NOTICE`:
+
+1. `ru-vosk07-hybrid.tar.gz` — Vosk Russian TTS (`vosk-model-tts-ru-0.7-multi`)
+   Copyright Alpha Cephei Inc.
+   License: Apache License 2.0 (`licenses/Apache-2.0.txt`)
+
+2. `ru-omographs-turbo31-int8.tar.gz` — RUAccent (`turbo3.1`)
+   Copyright Den4ikAI
+   License: MIT License (`licenses/MIT.txt`)
+
+3. `intl-supertonic3-hybrid.tar.gz` — Supertonic-3 TTS
+   Copyright (c) 2026 Supertone Inc.
+   License: OpenRAIL-M (`licenses/OpenRAIL-M.txt`)
+   Notice: Model weights in this pack were quantized from fp32 to INT8.
+   Redistribution and use are subject to the use-based restrictions in
+   Section 5 and Attachment A of `licenses/OpenRAIL-M.txt`.
+
+Repository metadata (`manifest.json`, `README.md`) is provided under the
+MIT License (`licenses/MIT.txt`).

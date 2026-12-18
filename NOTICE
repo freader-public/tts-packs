@@ -1,0 +1,48 @@
+FReader TTS Voice Packs — Third-Party Notices
+
+This repository distributes pre-packaged offline neural TTS models for FReader.
+See `licenses/` for the full text of each applicable license.
+
+--------------------------------------------------------------------------------
+Vosk Russian TTS (vosk-model-tts-ru-0.7-multi)
+--------------------------------------------------------------------------------
+Archive:  ru-vosk07-hybrid.tar.gz
+Upstream: https://alphacephei.com/vosk/models
+Copyright Alpha Cephei Inc.
+License:  Apache License 2.0 (licenses/Apache-2.0.txt)
+
+Modifications:
+- Model weights were exported/quantized for INT8 hybrid ONNX Runtime inference
+  and packaged with the pronunciation dictionary (`.vdict`) for mobile offline
+  use in FReader.
+
+--------------------------------------------------------------------------------
+RUAccent (turbo3.1)
+--------------------------------------------------------------------------------
+Archive:  ru-omographs-turbo31-int8.tar.gz
+Upstream: https://github.com/Den4ikAI/ruaccent
+Copyright Den4ikAI
+License:  MIT License (licenses/MIT.txt)
+
+Modifications:
+- Homograph disambiguation model weights were quantized to INT8 for mobile
+  ONNX Runtime inference.
+
+--------------------------------------------------------------------------------
+Supertonic-3 TTS
+--------------------------------------------------------------------------------
+Archive:  intl-supertonic3-hybrid.tar.gz
+Upstream: https://huggingface.co/Supertone/supertonic-3
+Copyright (c) 2026 Supertone Inc.
+License:  OpenRAIL-M (licenses/OpenRAIL-M.txt)
+
+Modifications (per OpenRAIL-M Section 4.c):
+- The model files in the FReader voice pack are modified from the original
+  release (huggingface.co/Supertone/supertonic-3): the weights were quantized
+  to INT8.
+- The model and its derivatives are subject to the use-based restrictions in
+  Section 5 and Attachment A of `licenses/OpenRAIL-M.txt`.
+
+Supertonic sample code:
+Copyright (c) 2025 Supertone Inc.
+License: MIT License (licenses/MIT.txt)
